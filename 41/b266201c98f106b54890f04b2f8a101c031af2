@@ -1,0 +1,29 @@
+ThirdPartyAdapters/inmobi/inmobi/build.gradle
+  s_1eb3041471bbd0::t_1c20a484e125b3 19,33
+ThirdPartyAdapters/inmobi/CHANGELOG.md
+  s_1eb3041471bbd0::t_1c20a484e125b3 3,5-12
+ThirdPartyAdapters/inmobi/inmobi/src/main/java/com/google/ads/mediation/inmobi/InMobiMediationAdapter.java
+  s_1eb3041471bbd0::t_1c20a484e125b3 16,219-226
+ThirdPartyAdapters/inmobi/inmobi/src/test/kotlin/com/google/ads/mediation/inmobi/InMobiInitializerTest.kt
+  s_1eb3041471bbd0::t_1c20a484e125b3 13-15,23,137-241
+ThirdPartyAdapters/inmobi/inmobi/src/main/java/com/google/ads/mediation/inmobi/InMobiInitializer.java
+  s_1eb3041471bbd0::t_1c20a484e125b3 31,61,64,66,68,113,115-121,123-130
+ThirdPartyAdapters/inmobi/inmobi/src/test/kotlin/com/google/ads/mediation/inmobi/InMobiMediationAdapterTest.kt
+  s_1eb3041471bbd0::t_1c20a484e125b3 48,283,291-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.3",
+  "base_commit_sha": "41b266201c98f106b54890f04b2f8a101c031af2",
+  "prompts": {},
+  "sessions": {
+    "s_1eb3041471bbd0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3462718c-8009-4ce4-a645-c3782cb2bb78",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "KowsicKumarG <kowsic.gopireddy@inmobi.com>"
+    }
+  }
+}
